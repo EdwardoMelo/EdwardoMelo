@@ -6,7 +6,7 @@
 
 ### Hi, I’m Eduardo 👋
 
-I build software with care for clean code and simple, useful interfaces.
+I build software that's scalable, well documented, cost effective and provides good user experience.
 
 [Portfolio](https://www.eduardomelodev.com) · [LinkedIn](https://www.linkedin.com/in/eduardo-melo-4025bb202/) · [Email](mailto:eduardo017melo@gmail.com)
 
