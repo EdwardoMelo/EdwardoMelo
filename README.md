@@ -6,7 +6,7 @@
 
 ### Hi, I’m Eduardo 👋
 
-I build software that's scalable, well documented, cost effective and provides good user experience.
+I build scalable, well-documented and cost-effective software that's easy to use.
 
 [Portfolio](https://www.eduardomelodev.com) · [LinkedIn](https://www.linkedin.com/in/eduardo-melo-4025bb202/) · [Email](mailto:eduardo017melo@gmail.com)
 
